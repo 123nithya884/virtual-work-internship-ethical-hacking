@@ -1,0 +1,37 @@
+# Cybersecurity Fundamentals
+
+## 1. Types of hackers
+n described by their purpose and permission. A **white-hat hacker** performs security work with the system owner's approval, such as checking a website for weaknesses and reporting them so they can be fixed. A **black-hat hacker** accesses systems without permission to steal information, disrupt services, or make money. A **grey-hat hacker** may look for weaknesses without approval and may later tell the owner; good intentions do not automatically make that access authorized. Ethical hacking is legal and responsible only when the owner has clearly approved the work, its targets, timing, and limits. NIST describes penetration testing as a constrained security test, which is why written permission and agreed rules matter.
+
+## 2. The CIA Tr
+Hackers are ofteiad
+
+The CIA Triad is a simple way to think about protecting information. **Confidentiality** means only approved people can see it; a student portal password helps keep grades private. **Integrity** means information stays accurate and is changed only in an approved way; access controls and change records help prevent an unauthorized edit to a grade. **Availability** means authorized people can use a service when needed; reliable backups and maintenance help keep class materials accessible. A security incident can affect one or more of these goals.
+
+## 3. Common threats
+
+**Malware** is harmful software that can steal, damage, or disrupt data and devices. It may arrive in an unsafe download, attachment, or bundled application. Students can reduce the risk by installing software only from trusted sources, keeping devices updated, and using reputable security protection.
+
+**Phishing** is a deceptive message or website that pretends to be trustworthy to trick someone into sharing information or opening a harmful link. It commonly arrives by email, text, or social media. Check the sender and web address, avoid unexpected attachments, and verify urgent requests through a separate trusted contact method.
+
+**Ransomware** is malware that can encrypt files and demand payment to restore access. It may arrive through a malicious link or file and can spread to other devices that are reachable. Keep software patched, use a separate backup, and tell a trusted IT or security contact quickly if a device behaves suspiciously. A backup gives an organization a recovery option; paying a criminal does not guarantee that files will be restored.
+
+## 4. Public incident: WannaCry and the NHS (2017)
+
+In May 2017, the WannaCry ransomware outbreak affected computers in many countries, including NHS organizations in England. It encrypted files and disrupted access to computers and services. The clearest CIA Triad impact was **availability**: staff could not reliably use affected systems, and the disruption led to appointments and operations being cancelled. Encryption also interfered with the integrity and usability of information, although the reported service disruption is best understood as an availability problem. UK government reporting says many affected devices were vulnerable because important security updates had not been applied. Timely patching, supported software, network separation, tested backups, and a practiced response plan could have reduced the chance and impact of the outbreak.
+
+## 5. Five safety tips for students
+
+1. Use a different, long password for each account and store it in a reputable password manager.
+2. Turn on multi-factor authentication wherever it is offered.
+3. Pause before opening unexpected links or attachments; verify the sender using a known contact route.
+4. Install operating-system and application updates promptly, preferably with automatic updates enabled.
+5. Back up important coursework to a trusted location and ask a teacher or IT contact for help if an account or device seems compromised.
+
+## Sources
+
+1. National Institute of Standards and Technology (NIST), *Cybersecurity and Privacy Glossary* — CIA, malware, phishing, and penetration-testing terms: https://csrc.nist.gov/glossary
+2. NIST, *Ransomware Protection and Response*: https://csrc.nist.gov/Projects/ransomware-protection-and-response
+3. Cybersecurity and Infrastructure Security Agency (CISA), *Secure Our World: Four Easy Ways to Stay Safe Online*: https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf
+4. UK Government, *A cyber-resilient health and adult social care system in England: Cyber security strategy to 2030* (WannaCry case study): https://www.gov.uk/government/publications/cyber-security-strategy-for-health-and-social-care-2023-to-2030/a-cyber-resilient-health-and-adult-social-care-system-in-england-cyber-security-strategy-to-2030
+5. Indian Computer Emergency Response Team (CERT-In), *Preventing Online Scams*, Advisory CIAD-2024-0050: https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2024-0050&pageid=PUBVLNOTES02
